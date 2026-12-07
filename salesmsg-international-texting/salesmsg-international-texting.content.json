@@ -1,0 +1,338 @@
+{
+  "template": "customer-guide",
+  "source": "/home/user/ssunduko/onepager/input/Salesmsg_International_Texting_and_Calling.pdf",
+  "model": "claude-code",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "content": {
+    "date_label": "April 2026",
+    "eyebrow": "International texting & calling",
+    "pages": [
+      {
+        "title": "Texting and calling",
+        "title_accent": "internationally",
+        "subtitle": "Where Salesmsg reaches, what it costs, and what to expect before you send.",
+        "blocks": [
+          {
+            "type": "callout",
+            "title": "Read this first",
+            "text": "Text 230+ countries from your existing U.S. or Canadian number — but calling and MMS reach only four countries. Costs vary by country; pilot a new market before you scale."
+          },
+          {
+            "type": "faq",
+            "heading": "Quick answers",
+            "items": [
+              {
+                "question": "Can I text outside the U.S. and Canada?",
+                "answer": "Yes — SMS to 230+ countries from your existing local number, once international texting is enabled."
+              },
+              {
+                "question": "Does it cost the same as a U.S. text?",
+                "answer": "No. Every country has its own credit rate. One 160-character text costs 1 credit to the U.S. and 23 credits to Belize."
+              },
+              {
+                "question": "Can I send MMS internationally?",
+                "answer": "Four countries only — U.S., Canada, U.K. and Australia. Media is not sent anywhere else."
+              },
+              {
+                "question": "Can I call internationally?",
+                "answer": "Same four countries. All other destinations are unavailable for outbound calling, even where texting works."
+              },
+              {
+                "question": "Will international contacts reply?",
+                "answer": "Sometimes. Many carriers replace your number with a local sender, which breaks the reply path entirely."
+              }
+            ]
+          },
+          {
+            "type": "definitions",
+            "heading": "Before you send — three setup steps",
+            "intro": "",
+            "striped": false,
+            "rows": [
+              {
+                "term": "Enable international texting",
+                "definition": "Settings → Organization Settings → International Texting. Required to reach most countries."
+              },
+              {
+                "term": "Complete compliance",
+                "definition": "10DLC for U.S./Canadian sending; U.K. regulatory bundle under Settings → Compliance → International."
+              },
+              {
+                "term": "Add country codes",
+                "definition": "Salesmsg adds +1 to any number without a code. Store +44 for U.K., +52 for Mexico."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Pick the right",
+        "title_accent": "sending number",
+        "subtitle": "Your sending number determines reach, reply paths, and billing rate.",
+        "blocks": [
+          {
+            "type": "table",
+            "heading": "Number types at a glance",
+            "columns": {
+              "label": "Number type",
+              "value": "Reaches",
+              "note": "Use it when"
+            },
+            "rows": [
+              {
+                "label": "U.S./Canadian local (10DLC)",
+                "value": "230+ countries",
+                "note": "Best default for reaching international contacts from North America."
+              },
+              {
+                "label": "U.K. mobile",
+                "value": "U.K. + supported",
+                "note": "Reliable two-way when messaging U.K. contacts regularly."
+              },
+              {
+                "label": "Toll-free (U.S./Canada)",
+                "value": "U.S. and Canada only",
+                "note": "Domestic only; never use for international traffic."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "heading": "What international texting costs",
+            "paragraphs": [
+              {
+                "lead": "Billed by segment.",
+                "text": "Salesmsg bills by segment. Carriers split long messages into segments; you pay for each one multiplied by the destination country's credit rate."
+              },
+              {
+                "lead": "Unicode doubles the cost.",
+                "text": "Any emoji, accented letter or smart quote switches the whole message to Unicode, dropping characters per segment from 160 to 70."
+              }
+            ]
+          },
+          {
+            "type": "example_cards",
+            "heading": "Credit cost examples",
+            "cards": [
+              {
+                "title": "To United States",
+                "detail": "49-char text, 1 segment",
+                "value": "1 credit"
+              },
+              {
+                "title": "To United Kingdom",
+                "detail": "Same message, 1 segment",
+                "value": "4 credits"
+              },
+              {
+                "title": "To Belize",
+                "detail": "Same message, 1 segment",
+                "value": "23 credits"
+              },
+              {
+                "title": "To Mexico",
+                "detail": "80-char with emoji, 2 seg.",
+                "value": "18 credits"
+              }
+            ],
+            "footnote": "Check the message composer before sending — it shows the exact segment count and credit cost."
+          }
+        ]
+      },
+      {
+        "title": "What to expect",
+        "title_accent": "on delivery",
+        "subtitle": "Four things change when your message leaves North America.",
+        "blocks": [
+          {
+            "type": "table",
+            "heading": "What the recipient sees",
+            "columns": {
+              "label": "What they see",
+              "value": "Common locations",
+              "note": "What it means for you"
+            },
+            "rows": [
+              {
+                "label": "Your actual number",
+                "value": "Germany, Spain, Japan",
+                "note": "Two-way conversation works normally."
+              },
+              {
+                "label": "A different local number",
+                "value": "Brazil, Mexico, South Africa",
+                "note": "Message arrives; replies never reach you."
+              },
+              {
+                "label": "A word or brand name",
+                "value": "France, Italy, India",
+                "note": "Message arrives; replying is impossible by design."
+              },
+              {
+                "label": "A warning label",
+                "value": "Singapore",
+                "note": "Foreign numbers display as \"Likely-SCAM\"; effectively unusable."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Eleven countries have no reply path",
+            "text": "UAE, Saudi Arabia, Qatar, Kuwait, China, Indonesia, Vietnam, Turkey, Nigeria, Egypt and South Korea. Send one-way notifications only; never offer a \"reply STOP\" — give a link instead."
+          },
+          {
+            "type": "text",
+            "heading": "\"Delivered\" does not always mean received",
+            "paragraphs": [
+              {
+                "lead": "Links are a deliverability risk.",
+                "text": "Shortened URLs are prohibited in India, Thailand, Philippines, Saudi Arabia, China and UAE. Turn off link shortening for international sends; use a full branded URL where links are allowed."
+              },
+              {
+                "lead": "Non-Latin characters cost twice.",
+                "text": "Accented characters force Unicode encoding, cutting characters per segment in half. A 150-character Cyrillic message to Russia is three segments at 60 credits each — 180 credits total."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "MMS, calling,",
+        "title_accent": "and compliance",
+        "subtitle": "Coverage limits, regional consent rules, and markets that need extra setup.",
+        "blocks": [
+          {
+            "type": "definitions",
+            "heading": "MMS and calling coverage",
+            "intro": "MMS and outbound calling are limited to four countries. SMS reaches far wider.",
+            "striped": false,
+            "rows": [
+              {
+                "term": "SMS outbound",
+                "definition": "230+ countries from a U.S. or Canadian 10DLC number."
+              },
+              {
+                "term": "MMS outbound",
+                "definition": "U.S., Canada, U.K. and Australia only."
+              },
+              {
+                "term": "Voice calling",
+                "definition": "U.S., Canada, U.K. and Australia only."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "heading": "Consent and compliance by region",
+            "columns": {
+              "label": "Region",
+              "value": "Law",
+              "note": "Key obligation"
+            },
+            "rows": [
+              {
+                "label": "United States",
+                "value": "TCPA",
+                "note": "Written consent required; 10DLC registration on top."
+              },
+              {
+                "label": "Canada",
+                "value": "CASL",
+                "note": "Express opt-in; penalties up to CAD $10M."
+              },
+              {
+                "label": "United Kingdom",
+                "value": "PECR + GDPR",
+                "note": "Affirmative consent required; opt-out in every message."
+              },
+              {
+                "label": "European Union",
+                "value": "GDPR + ePrivacy",
+                "note": "Affirmative consent; respect per-country quiet hours."
+              },
+              {
+                "label": "Australia",
+                "value": "Spam Act 2003",
+                "note": "Express or inferred consent; unsubscribe honored within 5 days."
+              },
+              {
+                "label": "Mexico",
+                "value": "LFPDPPP + REPEP",
+                "note": "Scrub campaigns against the REPEP do-not-contact registry."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "STOP is not a global standard",
+            "text": "In Mexico the keyword is BAJA. In France, a phone opt-out is prohibited — give a web link. In 11 no-reply countries, a link is the only compliant option."
+          }
+        ]
+      },
+      {
+        "title": "Calling rates",
+        "title_accent": "and troubleshooting",
+        "subtitle": "Key outbound call rates and fixes for the most common problems.",
+        "blocks": [
+          {
+            "type": "stat_cards",
+            "heading": "Outbound calling rates from a U.S. inbox",
+            "intro": "Rates depend on the contact's country and the specific number prefix dialed.",
+            "cards": [
+              {
+                "label": "U.S. and Canada",
+                "value": "1 credit/min",
+                "caption": "standard prefix (+1)",
+                "points": []
+              },
+              {
+                "label": "U.K. landline",
+                "value": "2 credits/min",
+                "caption": "landline and freephone (+44)",
+                "points": []
+              },
+              {
+                "label": "U.K. mobile",
+                "value": "3 credits/min",
+                "caption": "main mobile ranges (+44 7...)",
+                "points": []
+              }
+            ],
+            "footnote": "Call forwarding bills two legs: inbound + outbound per minute. A 4-min forwarded U.K. call costs 16 credits."
+          },
+          {
+            "type": "faq",
+            "heading": "When something doesn't work",
+            "items": [
+              {
+                "question": "Why do contacts show as invalid internationally?",
+                "answer": "International texting is off, or the number lacks a country code. Enable the setting; store numbers with a + prefix."
+              },
+              {
+                "question": "Messages send but nobody ever replies?",
+                "answer": "The carrier is rewriting your sender. Check the delivery section; switch to a one-way format with a reply link."
+              },
+              {
+                "question": "Shows delivered but recipient received nothing?",
+                "answer": "Filtering occurred after carrier acceptance. Remove links and phone numbers from the body, then retest."
+              },
+              {
+                "question": "Credit usage far higher than expected?",
+                "answer": "Likely Unicode encoding from an emoji or accented character, a high-rate destination, or a forwarded call."
+              },
+              {
+                "question": "Can't call a country you can text?",
+                "answer": "Calling is limited to U.S., Canada, U.K. and Australia. All other destinations are unavailable for outbound calling."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Planning a launch into a new market?",
+            "text": "Bring in your Customer Success Manager before building the campaign. Registrations take two to six weeks; a short pilot costs far less than discovering problems at scale."
+          }
+        ]
+      }
+    ]
+  }
+}
