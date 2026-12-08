@@ -1,0 +1,163 @@
+{
+  "template": "customer-guide",
+  "source": "input/Salesmsg_Academy.pdf",
+  "model": "claude-code",
+  "generatedAt": "2026-12-08T00:00:00.000Z",
+  "content": {
+    "date_label": "",
+    "eyebrow": "Salesmsg Academy",
+    "pages": [
+      {
+        "title": "Your Academy",
+        "title_accent": "at a glance",
+        "subtitle": "Five tracks from first text to certified partner. Free for every Salesmsg customer.",
+        "blocks": [
+          {
+            "type": "highlight",
+            "statement": "~ 1 to 5 min per lesson",
+            "note": "Watch at your own pace, apply it right after"
+          },
+          {
+            "type": "table",
+            "heading": "The five tracks",
+            "columns": {
+              "label": "Track",
+              "value": "Built for",
+              "note": "What you'll learn"
+            },
+            "rows": [
+              {
+                "label": "1. Salesmsg Essentials",
+                "value": "Reps, SDRs, new users",
+                "note": "Send your first text, manage your inbox, schedule messages, and work from mobile."
+              },
+              {
+                "label": "2. Admin and Owner",
+                "value": "Account owners, admins",
+                "note": "Set up your team, register for 10DLC, build call flows, and configure compliance settings."
+              },
+              {
+                "label": "3. Power User",
+                "value": "Ops, automation builders",
+                "note": "Build automations, connect HubSpot and Salesforce, set up AI agents, and use the API."
+              },
+              {
+                "label": "4. Textize Your Business",
+                "value": "Business owners, revenue leaders",
+                "note": "Learn the Textize framework (Capture, Connect, Convert, Care) and build a 30-day plan."
+              },
+              {
+                "label": "5. Agency Certification (coming soon)",
+                "value": "Agencies, consultants",
+                "note": "Learn the partner program, set up client accounts, and earn your certification."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Your Academy login is separate",
+            "text": "Your Salesmsg app login and your Academy login are two different accounts. Create your free Academy account the first time you visit. It takes about a minute."
+          }
+        ]
+      },
+      {
+        "title": "Start learning in",
+        "title_accent": "under two minutes",
+        "subtitle": "Three steps to your first lesson. No approval, no onboarding call, no waiting.",
+        "blocks": [
+          {
+            "type": "definitions",
+            "heading": "How to get started",
+            "intro": "Have these ready and you'll be watching your first lesson in minutes.",
+            "striped": false,
+            "rows": [
+              {
+                "term": "1. Have Salesmsg account",
+                "definition": "Any plan works, including a free 14-day trial. Start at salesmessage.com."
+              },
+              {
+                "term": "2. Create Academy account",
+                "definition": "Go to salesmessage.com/academy and create your free account. It's separate from your app login."
+              },
+              {
+                "term": "3. Pick your track",
+                "definition": "Choose the track that matches your role and start the first lesson."
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "heading": "Quick answers",
+            "items": [
+              {
+                "question": "Is it really free?",
+                "answer": "Yes. All tracks are free for Salesmsg customers, including trial users."
+              },
+              {
+                "question": "How long are the lessons?",
+                "answer": "Most are 1 to 5 minutes. Short enough for a coffee break."
+              },
+              {
+                "question": "Which track should I start with?",
+                "answer": "Reps and new users: Track 1. Admins: Track 2. Automation builders: Track 3. Business owners: Track 4. Agencies: Track 5."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Links and",
+        "title_accent": "support",
+        "subtitle": "Every resource you need, plus how to share the Academy with your team.",
+        "blocks": [
+          {
+            "type": "table",
+            "heading": "Links and support",
+            "columns": {
+              "label": "Resource",
+              "value": "Link",
+              "note": ""
+            },
+            "rows": [
+              {
+                "label": "Academy landing page",
+                "value": "salesmessage.com/academy",
+                "note": ""
+              },
+              {
+                "label": "Academy help article",
+                "value": "help.salesmessage.com",
+                "note": ""
+              },
+              {
+                "label": "Help center",
+                "value": "help.salesmessage.com",
+                "note": ""
+              },
+              {
+                "label": "Text us",
+                "value": "(888) 409-2298",
+                "note": ""
+              },
+              {
+                "label": "Email support",
+                "value": "support@salesmessage.com",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "heading": "Share it with your team",
+            "paragraphs": [
+              {
+                "lead": "Forward this PDF",
+                "text": "or share the Academy link. Each person creates their own free account and picks the track for their role. Track 1 works well as a first-week onboarding checklist for new hires."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
