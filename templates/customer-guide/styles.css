@@ -17,7 +17,7 @@
 
 /* Hero band with logo and date */
 .template-customer-guide .guide-hero {
-  height: 210pt;
+  height: 180pt;
   padding: 23pt var(--page-margin) 0;
 }
 .template-customer-guide .topbar { display: flex; justify-content: space-between; align-items: flex-start; }
@@ -72,7 +72,8 @@
 .template-customer-guide .table .thead,
 .template-customer-guide .table .tr { display: grid; grid-template-columns: 57% 43% 0; align-items: start; }
 .template-customer-guide .table.has-note .thead,
-.template-customer-guide .table.has-note .tr { grid-template-columns: 130pt 100pt 1fr; }
+.template-customer-guide .table.has-note .tr { grid-template-columns: 150pt 115pt 1fr; }
+.template-customer-guide .table .tr .label { overflow-wrap: break-word; }
 .template-customer-guide .table .thead { padding: 10pt; font-size: 11pt; font-weight: 600; color: var(--color-primary); }
 .template-customer-guide .table .tr .value { font-size: 11pt; font-weight: 600; }
 .template-customer-guide .table.has-note .tr .label { font-size: 11pt; font-weight: 600; }
@@ -85,7 +86,7 @@
 .template-customer-guide .btn-cta { text-align: center; padding-top: 4pt; padding-bottom: 4pt; }
 .template-customer-guide .cta-btn {
   display: inline-block;
-  background: var(--color-cta);
+  background: var(--color-primary);
   color: #fff;
   font-family: var(--font-headline);
   font-weight: 700;
@@ -104,9 +105,6 @@
 /* Spread any leftover space evenly around the blocks instead of leaving one empty
    band above the footer. The renderer measures fit with .fit-measure on <html>,
    which turns this off so free-space reporting stays honest. */
-:root:not(.fit-measure) .template-customer-guide .page > .spacer { flex: 0 0 0; }
-:root:not(.fit-measure) .template-customer-guide .page > .guide-body {
-  flex: 1 1 auto;
-  display: flex; flex-direction: column; justify-content: space-evenly;
-}
-:root:not(.fit-measure) .template-customer-guide .page > .guide-body > .block + .block { margin-top: 0; }
+:root:not(.fit-measure) .template-customer-guide .page > .spacer { flex: 1 1 auto; }
+:root:not(.fit-measure) .template-customer-guide .page > .guide-body { flex: 0 0 auto; }
+:root:not(.fit-measure) .template-customer-guide .page > .guide-body > .block + .block { margin-top: 20pt; }
