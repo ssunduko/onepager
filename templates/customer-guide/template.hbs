@@ -30,7 +30,7 @@
       {{#if heading}}<h2>{{heading}}</h2>{{/if}}
       {{#if intro}}<p class="intro">{{intro}}</p>{{/if}}
       <dl>
-        {{#each rows}}<div class="row"><dt>{{term}}</dt><dd>{{definition}}</dd></div>{{/each}}
+        {{#each rows}}<div class="row"><dt>{{term}}</dt><dd>{{{definition}}}</dd></div>{{/each}}
       </dl>
     </section>
     {{/if}}
@@ -65,6 +65,13 @@
     </section>
     {{/if}}
 
+    {{#if (eq type "button")}}
+    <section class="block btn-cta">
+      <a href="{{href}}" class="cta-btn">{{{label}}}</a>
+      {{#if note}}<p class="note">{{note}}</p>{{/if}}
+    </section>
+    {{/if}}
+
     {{#if (eq type "table")}}
     <section class="block table{{#if columns.note}} has-note{{/if}}{{#each rows}}{{#if note}} has-note{{/if}}{{/each}}">
       {{#if heading}}<h2>{{heading}}</h2>{{/if}}
@@ -72,7 +79,7 @@
       <header class="thead"><span>{{columns.label}}</span><span>{{columns.value}}</span><span>{{columns.note}}</span></header>
       {{/if}}
       {{#each rows}}
-      <div class="tr"><span class="label">{{label}}</span><span class="value">{{value}}</span><span class="note">{{note}}</span></div>
+      <div class="tr"><span class="label">{{label}}</span><span class="value">{{{value}}}</span><span class="note">{{note}}</span></div>
       {{/each}}
     </section>
     {{/if}}

@@ -82,6 +82,21 @@
 .template-customer-guide .faq .qa { padding: 7.5pt 0; }
 .template-customer-guide .faq h3 { font-size: 12pt; font-weight: 600; margin-bottom: 7.5pt; }
 
+.template-customer-guide .btn-cta { text-align: center; padding-top: 4pt; padding-bottom: 4pt; }
+.template-customer-guide .cta-btn {
+  display: inline-block;
+  background: var(--color-cta);
+  color: #fff;
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 11pt;
+  padding: 10pt 24pt;
+  border-radius: 100pt;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+.template-customer-guide .btn-cta .note { margin-top: 7.5pt; color: var(--color-meta); font-size: 9.5pt; }
+
 .template-customer-guide .text h2 { margin-bottom: 7.5pt; }
 .template-customer-guide .text p + p { margin-top: 7.5pt; }
 .template-customer-guide .text strong { font-weight: 700; }

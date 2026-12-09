@@ -292,6 +292,18 @@
                   },
                   {
                     "type": "object",
+                    "description": "A single CTA button, centered, with an optional caption line.",
+                    "properties": {
+                      "type": { "type": "string", "enum": ["button"] },
+                      "label": { "type": "string", "description": "Button text, at most 8 words." },
+                      "href": { "type": "string", "description": "Full URL the button links to." },
+                      "note": { "type": "string", "description": "Optional caption below the button, at most 12 words, or empty." }
+                    },
+                    "required": ["type", "label", "href", "note"],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
                     "description": "Striped table with a blue header row and an optional note column.",
                     "properties": {
                       "type": {
