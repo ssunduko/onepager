@@ -8,7 +8,7 @@
     "eyebrow": "Salesmsg Academy",
     "pages": [
       {
-        "title": "Your Academy",
+        "title": "Salesmsg Academy",
         "title_accent": "at a glance",
         "subtitle": "Five tracks from first text to certified partner. Free for every Salesmsg customer.",
         "blocks": [
@@ -16,6 +16,12 @@
             "type": "highlight",
             "statement": "~ 1 to 5 min per lesson",
             "note": "Watch at your own pace, apply it right after"
+          },
+          {
+            "type": "button",
+            "label": "Create your free Academy account →",
+            "href": "https://salesmsg.circle.so/join?invitation_token=485bfc04b843f25eb68b34bb9fa018c0919baaf9-761b261d-61d5-45f7-870e-618917effcc3",
+            "note": ""
           },
           {
             "type": "table",
@@ -62,8 +68,8 @@
       },
       {
         "title": "Start learning in",
-        "title_accent": "under two minutes",
-        "subtitle": "Three steps to your first lesson. No approval, no onboarding call, no waiting.",
+        "title_accent": "minutes",
+        "subtitle": "",
         "blocks": [
           {
             "type": "definitions",
@@ -76,8 +82,8 @@
                 "definition": "Any plan works, including a free 14-day trial. Start at salesmessage.com."
               },
               {
-                "term": "2. Create Academy account",
-                "definition": "Go to salesmessage.com/academy and create your free account. It's separate from your app login."
+                "term": "2. Register Academy account",
+                "definition": "<a href=\"https://salesmsg.circle.so/join?invitation_token=485bfc04b843f25eb68b34bb9fa018c0919baaf9-761b261d-61d5-45f7-870e-618917effcc3\">Create your free Academy account</a>. It's separate from your app login."
               },
               {
                 "term": "3. Pick your track",
@@ -121,27 +127,27 @@
             "rows": [
               {
                 "label": "Academy landing page",
-                "value": "salesmessage.com/academy",
+                "value": "<a href=\"https://salesmessage.com/academy\">salesmessage.com/academy</a>",
                 "note": ""
               },
               {
                 "label": "Academy help article",
-                "value": "help.salesmessage.com",
+                "value": "<a href=\"https://help.salesmessage.com\">help.salesmessage.com</a>",
                 "note": ""
               },
               {
                 "label": "Help center",
-                "value": "help.salesmessage.com",
+                "value": "<a href=\"https://help.salesmessage.com\">help.salesmessage.com</a>",
                 "note": ""
               },
               {
                 "label": "Text us",
-                "value": "(888) 409-2298",
+                "value": "<a href=\"sms:+18884092298\">(888) 409-2298</a>",
                 "note": ""
               },
               {
                 "label": "Email support",
-                "value": "support@salesmessage.com",
+                "value": "<a href=\"mailto:support@salesmessage.com\">support@salesmessage.com</a>",
                 "note": ""
               }
             ]
